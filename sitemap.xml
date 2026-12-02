@@ -71,22 +71,62 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://wardrafter.com/blog-condo-001.html</loc>
+    <loc>https://wardrafter.com/blog-archive-cl.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-archive-condo.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-archive-env.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-archive-lt.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-archive-re.html</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-lt-009.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://wardrafter.com/blog-condo-002.html</loc>
+    <loc>https://wardrafter.com/blog-lt-008.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://wardrafter.com/blog-condo-003.html</loc>
+    <loc>https://wardrafter.com/blog-lt-007.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://wardrafter.com/blog-lt-001.html</loc>
+    <loc>https://wardrafter.com/blog-lt-006.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-lt-005.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-lt-004.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-lt-003.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
@@ -96,12 +136,122 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://wardrafter.com/blog-lt-001.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-010.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-009.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-008.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-007.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-006.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-005.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-004.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-003.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-002.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-condo-001.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-009.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-008.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-007.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-006.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-005.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-004.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-003.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-cl-002.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://wardrafter.com/blog-cl-001.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://wardrafter.com/blog-re-001.html</loc>
+    <loc>https://wardrafter.com/blog-re-006.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-re-005.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-re-004.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-re-003.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
@@ -111,12 +261,37 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://wardrafter.com/blog-env-001.html</loc>
+    <loc>https://wardrafter.com/blog-re-001.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-env-006.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-env-005.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-env-004.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-env-003.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://wardrafter.com/blog-env-002.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://wardrafter.com/blog-env-001.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
