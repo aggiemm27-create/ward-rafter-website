@@ -206,6 +206,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://wardrafter.com/blog-cl-010.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://wardrafter.com/blog-cl-009.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
