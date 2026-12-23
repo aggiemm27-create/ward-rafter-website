@@ -286,6 +286,11 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://wardrafter.com/blog-env-008.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://wardrafter.com/blog-env-007.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
